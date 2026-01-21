@@ -1,0 +1,9 @@
+id=AZURE
+name=STRP ✗ AZURE
+version=v1.0 (HotFix)
+versionCode=1012
+author=@CRANKV2 | Telegram | GITHUB
+description=🎨 Enhance Your Display! Fine-Tune Color Calibration for a Stunning Visual Experience. Elevate Your Device's Display Quality with AZURE! 💥 Termux Command su -c AZURE 🌈
+support=https://t.me/AndroidRootModulesCommunity
+donate=https://www.paypal.com/donate/?hosted_button_id=ZYR8QRKTJ9NPU
+minMagisk=20000

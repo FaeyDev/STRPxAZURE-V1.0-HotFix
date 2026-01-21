@@ -1,0 +1,11 @@
+### Changelog v1.0 Stable Release:
+- Added KCAL display calibration technology for advanced color adjustment.
+- Included over 60 built-in presets to cater to various preferences.
+- Integrated Surface Flinger presets for brightness and saturation enhancement.
+- Provided an intuitive menu system for easy access to settings and presets.
+- Streamlined installation process for a seamless experience.
+- Optimized battery consumption to ensure minimal impact on device performance.
+- Enhanced compatibility with a wider range of devices, ensuring a consistent experience across different hardware.
+- Added a "Quick Reset" option to revert to default settings instantly, providing a convenient way to troubleshoot or experiment with different configurations.
+- Improved on-screen tooltips and user guidance to enhance the user experience, making it easier to understand and utilize the available features.
+- Addressed minor bugs and issues, ensuring a stable and reliable release & user experience.
